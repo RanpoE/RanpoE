@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm RanpoE 👋
 
-<!--
-**RanpoE/RanpoE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate software engineer experienced in **Python**, **React**, and **AWS**.  
+I love building scalable solutions, exploring new technologies, and collaborating on open source projects.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- Python • React • AWS
+- Backend and frontend development
+- Cloud architecture & automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎮 Hobbies & Interests
+- Playing Zelda 🗡️
+- Riding motorcycles 🏍️
+- Coding for fun & learning new things 💻
+
+## 📫 Let's Connect
+Feel free to reach out, collaborate, or just chat about tech, games, or bikes!
+
+<!-- You can add social links here if you want (e.g., LinkedIn, Twitter) -->
+
+---
+
+> “It’s dangerous to go alone! Take this.”  
+> — The Legend of Zelda
